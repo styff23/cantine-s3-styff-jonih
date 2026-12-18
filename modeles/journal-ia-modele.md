@@ -14,7 +14,7 @@ Une ligne par demande.
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
 | 1 | | | | | | |
-| 2 |18/12/26 |claude  |fonction d recuperation et calcul + redirect|modofier  a cause table ot null |j ai rentre des donne | |
+| 2 |18/12/26 |claude  |fonction d recuperation et calcul + redirect|modofier  a cause table ot null |j ai rentre des donne |d22653d88d98517d5eae0219c0dfa6237c1954bc |B1 1
 
 ## Bilan personnel
 
