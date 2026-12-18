@@ -4,12 +4,12 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |RABARINANTENAINA Fitahiantsoa Jonih | ETU |4682 |
+| Étudiant B |RKOTOSON Kevin styff | ETU |5078 |
 
 Adresse du dépôt public : 
 
----
+---https://github.com/styff23/cantine-s3-styff-jonih
 
 ## Aide-mémoire
 
@@ -82,7 +82,7 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 (Écrivez ici les choix du binôme : où se trouve chaque règle, pourquoi, les difficultés.)
 
----
+---on set diviser le travail moi niveau 2 complet et lui niveau 1.dificulter au niveau des routes et calcul 
 
 ## Réponses aux questions de réflexion
 
@@ -94,6 +94,6 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 2
 
-1. 
-2. 
-3. 
+1. car les nombres entier sont facilement utilisable que les nombre a virgule
+2. pour pouvoir conserver l utilisateur
+3. facilite la jestion ,et permet de me facilement l utiliser on cas de besion 
