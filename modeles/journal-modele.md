@@ -14,7 +14,7 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| | | | | |
+|18/12/26 |niveau 2 | d22653d88d98517d5eae0219c0dfa6237c1954bc| | |
 | | | | | |
 | | | | | |
 
